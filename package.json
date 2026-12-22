@@ -13,10 +13,10 @@
   },
   "devDependencies": {
     "@eslint/core": "1.2.1",
-    "@oxlint/plugins": "1.97.0",
+    "@oxlint/plugins": "1.98.0",
     "eslint": "10.17.0",
-    "oxfmt": "0.82.0",
-    "oxlint": "1.97.0",
+    "oxfmt": "0.83.0",
+    "oxlint": "1.98.0",
     "typescript": "7.0.2",
     "vitest": "5.1.2"
   },
